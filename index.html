@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Louie Jay M. Aguado | Educational Tour Portfolio</title>
+
+    <meta name="description" content="The personal portfolio and educational tour journal of Louie Jay M. Aguado, BSIT student at Holy Cross of Davao College.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="top-line"></div>
+
+    <!-- NAVIGATION -->
+    <header class="site-header">
+        <a href="#home" class="logo">LJ<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <nav id="nav">
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#tour">Educational Tour</a>
+            <a href="#certificates">Certificates</a>
+            <a href="#journal">Journal</a>
+        </nav>
+    </header>
+
+
+    <!-- INTRODUCTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="eyebrow">MY EDUCATIONAL JOURNEY · 2026</p>
+
+            <h1>
+                Learning Beyond<br>
+                <span>The Classroom.</span>
+            </h1>
+
+            <p class="hero-description">
+                Welcome to my personal portfolio. This website documents
+                my educational tour experiences, company visits, discoveries,
+                and learnings as an Information Technology student.
+            </p>
+
+            <div class="tech-tags">
+                <span>INFORMATION TECHNOLOGY</span>
+                <span>•</span>
+                <span>DIGITAL INNOVATION</span>
+                <span>•</span>
+                <span>LEARNING JOURNEY</span>
+            </div>
+
+            <div class="hero-details">
+                <div>
+                    <strong>LOUIE JAY M. AGUADO</strong>
+                    <span>BSIT Student</span>
+                </div>
+
+                <div>
+                    <strong>HOLY CROSS OF DAVAO COLLEGE</strong>
+                    <span>Davao City, Philippines</span>
+                </div>
+            </div>
+
+            <a href="#tour" class="primary-btn">
+                Explore My Journey →
+            </a>
+        </div>
+
+        <div class="hero-photo">
+            <img
+                src="assets/images/profile.jpeg"
+                alt="Louie Jay M. Aguado"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            >
+
+            <div class="photo-placeholder">
+                <span>YOUR PHOTO HERE</span>
+                <small>Replace profile.jpg with your own picture</small>
+            </div>
+
+            <div class="photo-caption">
+                <span>01 / ABOUT THE AUTHOR</span>
+                <span>BSIT STUDENT</span>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT ME -->
+    <section class="about section-padding" id="about">
+
+        <div class="section-heading">
+            <p class="eyebrow">GET TO KNOW ME</p>
+            <h2>Behind the <span>Journey.</span></h2>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-number">01</div>
+
+            <div class="about-text">
+                <h3>Hello, I'm Louie Jay M. Aguado.</h3>
+
+                <p>
+                    I am a Bachelor of Science in Information Technology
+                    student at Holy Cross of Davao College. I am passionate
+                    about technology, learning new skills, and understanding
+                    how information systems and technology are used in
+                    real-world environments.
+                </p>
+
+                <p>
+                    Through our educational tour, I had the opportunity
+                    to visit different organizations, observe their
+                    operations, and gain valuable knowledge outside
+                    the classroom.
+                </p>
+
+                <p>
+                    This portfolio serves as a collection of my experiences,
+                    photographs, certificates, and personal reflections
+                    throughout the journey.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- EDUCATIONAL TOUR -->
+    <section class="tour section-padding" id="tour">
+
+        <div class="section-heading">
+            <p class="eyebrow">THE EXPERIENCE</p>
+            <h2>Educational <span>Tour.</span></h2>
+
+            <p class="section-description">
+                A collection of photographs and memorable experiences
+                from the companies and organizations we visited.
+            </p>
+        </div>
+
+        <div class="tour-grid" id="tourGrid">
+            <!-- Company albums are generated by script.js -->
+        </div>
+
+    </section>
+
+
+    <!-- CERTIFICATES -->
+    <section class="certificates section-padding" id="certificates">
+
+        <div class="section-heading">
+            <p class="eyebrow">ACHIEVEMENTS & DOCUMENTATION</p>
+            <h2>My <span>Certificates.</span></h2>
+
+            <p class="section-description">
+                Certificates and documents received during my educational tour.
+            </p>
+        </div>
+
+        <div class="certificate-grid">
+
+            <div class="certificate-card">
+                <img src="assets/certificates/certificate-1.jpeg"
+                     alt="Educational Tour Certificate"
+                     onclick="openCertificate(this.src)">
+
+                <h3>Educational Tour Certificate</h3>
+         <!--   <p>Click the certificate to view it.</p> -->       
+            </div>
+
+ <!--
+                       <div class="certificate-card">
+                <img src="assets/certificates/certificate-2.jpg"
+                     alt="Additional Certificate"
+                     onclick="openCertificate(this.src)">
+
+                <h3>Additional Certificate</h3>
+                <p>Click the certificate to view it.</p>
+            </div>
+-->
+        </div>
+
+    </section>
+
+
+    <!-- JOURNAL -->
+    <section class="journal section-padding" id="journal">
+
+        <div class="section-heading">
+            <p class="eyebrow">PERSONAL REFLECTIONS</p>
+            <h2>Tour <span>Journal.</span></h2>
+
+            <p class="section-description">
+                My experiences, observations, and lessons learned
+                during the educational tour.
+            </p>
+        </div>
+
+        <div class="journal-grid">
+
+            <article class="journal-card">
+                <span>01 / LEARNING</span>
+                <h3>Learning Outside the Classroom</h3>
+
+                <p>
+                    Throughout our educational tour, 
+                    I gained valuable knowledge about how Information Technology is applied in different industries and organizations. 
+                    From our visits to the Public Safety and Security Office and CDRRMC, I 
+                    learned how technology, communication systems, and organized teamwork play 
+                    important roles in maintaining public safety and responding to emergencies. 
+                    I also gained insights into the IT industry through Jairosoft and Active System Software, 
+                    where I learned about web development, e-learning platforms, Point of Sale (POS) systems, 
+                    and other software solutions that help businesses improve their operations. 
+                    One important lesson I learned is that technology is not only about creating programs or applications but also about developing solutions that address real-world problems. 
+                    I also realized that Artificial Intelligence can be a useful tool for developers, provided that they understand their work and take responsibility for the code they create.
+                </p>
+            </article>
+
+            <article class="journal-card">
+                <span>02 / OBSERVATION</span>
+                <h3>Discovering the IT Industry</h3>
+
+                <p>
+                    During the educational tour, 
+                    I observed that each company and organization 
+                    uses technology in different ways depending on its purpose and responsibilities. 
+                    Despite their differences, they all share the goal of providing efficient services and helping people. 
+                    I noticed how important teamwork, proper communication, data security, and technical knowledge are in their daily operations. 
+                    I was particularly impressed by how the public safety offices use CCTV systems and emergency hotlines to assist the community, 
+                    while the IT companies develop software that makes business operations easier and more convenient. 
+                    I also observed that professionals must continuously adapt to new technologies and industry developments to remain effective in their respective fields.
+                </p>
+            </article>
+
+            <article class="journal-card">
+                <span>03 / REFLECTION</span>
+                <h3>Lessons for My Future Career</h3>
+
+                <p>
+                    This educational tour was a meaningful and valuable experience for me as a BSIT student. 
+                    It allowed me to see how the lessons we learn inside the classroom are applied in actual workplaces. 
+                    I realized that pursuing a career in Information Technology requires more than just knowing 
+                    how to code; it also requires problem-solving skills, creativity, teamwork, responsibility, and a willingness to learn new things. 
+                    The discussions about Artificial Intelligence also reminded me 
+                    that I should not depend entirely on technology but instead use it as a tool to improve my skills and knowledge. 
+                    Overall, this experience inspired me to take my studies more seriously, explore different areas of IT, 
+                    and prepare myself for the challenges of the industry. It also helped me understand that as a future IT professional, 
+                    I have the opportunity to create technologies that can make people's lives easier, safer, and better.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>LOUIE JAY M. AGUADO<span>.</span></h2>
+
+        <p>BSIT Student | Holy Cross of Davao College</p>
+
+        <p class="footer-small">
+            Educational Tour Portfolio · 2026
+        </p>
+
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+
+    <!-- PHOTO ALBUM VIEWER -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close-lightbox" id="closeLightbox">×</button>
+
+        <button class="lightbox-arrow prev" id="prevPhoto">❮</button>
+
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="Tour photograph">
+
+            <div class="lightbox-info">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxCounter"></p>
+            </div>
+        </div>
+
+        <button class="lightbox-arrow next" id="nextPhoto">❯</button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
